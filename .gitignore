@@ -3,3 +3,4 @@
 *.zip
 test/out/
 __pycache__/
+!download/fast_mod_loading.dll

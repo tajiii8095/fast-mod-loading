@@ -14,7 +14,7 @@ Your result depends on your mods. If none of them is an unpacked folder, the plu
 ## Install
 
 1. Close the game.
-2. Copy `fast_mod_loading.dll` to `Steam\steamapps\common\Euro Truck Simulator 2\bin\win_x64\plugins`. Create the `plugins` folder if it is not there.
+2. Download [fast_mod_loading.dll](download/fast_mod_loading.dll) and copy it to `Steam\steamapps\common\Euro Truck Simulator 2\bin\win_x64\plugins`. Create the `plugins` folder if it is not there.
 3. Start the game. `game.log.txt` should have the line `[fastload] Fast Mod Loading 0.1 is on`.
 
 To remove the plugin, delete the file. No game file and no mod is changed.
